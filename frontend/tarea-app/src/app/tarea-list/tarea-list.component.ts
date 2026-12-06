@@ -1,6 +1,6 @@
 // tarea-list.component.ts
 
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, signal } from '@angular/core';
 import { TareaService } from '../tarea.service';
 
 @Component({
@@ -8,13 +8,13 @@ import { TareaService } from '../tarea.service';
   templateUrl: './tarea-list.component.html',
 })
 export class TareaListComponent implements OnInit {
-  tareas: any[] = [];
+  tareas = signal<any[]>([]);
 
   constructor(private tareaService: TareaService) {}
 
   ngOnInit(): void {
     this.tareaService.getTareas().subscribe((data) => {
-      this.tareas = data;
+      this.tareas.set(data);
     });
   }
 }

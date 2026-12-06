@@ -1,7 +1,7 @@
 <!-- tarea-list.component.html -->
 
 <ul>
-  <li *ngFor="let tarea of tareas">
-    {{ tarea.titulo }} - {{ tarea.completada ? 'Completada' : 'Pendiente' }}
-  </li>
+  @for (tarea of tareas(); track tarea.id) {
+    <li>{{ tarea.titulo }} - {{ tarea.completada ? 'Completada' : 'Pendiente' }}</li>
+  }
 </ul>
