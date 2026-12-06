@@ -1,0 +1,7 @@
+<!-- tarea-list.component.html -->
+
+<ul>
+  @for (tarea of tareas(); track tarea.id) {
+    <li>{{ tarea.titulo }} - {{ tarea.completada ? 'Completada' : 'Pendiente' }}</li>
+  }
+</ul>
