@@ -3,6 +3,7 @@
 import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
+import { Tarea } from './tarea.model';
 
 @Injectable({
   providedIn: 'root',
@@ -12,11 +13,11 @@ export class TareaService {
 
   constructor(private http: HttpClient) {}
 
-  getTareas(): Observable<any> {
-    return this.http.get(this.apiUrl);
+  getTareas(): Observable<Tarea[]> {
+    return this.http.get<Tarea[]>(this.apiUrl);
   }
 
-  crearTarea(tarea: any): Observable<any> {
-    return this.http.post(this.apiUrl, tarea);
+  crearTarea(tarea: Tarea): Observable<Tarea> {
+    return this.http.post<Tarea>(this.apiUrl, tarea);
   }
 }
