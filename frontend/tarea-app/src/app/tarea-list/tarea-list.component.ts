@@ -14,7 +14,7 @@ export class TareaListComponent implements OnInit {
 
   ngOnInit(): void {
     this.tareaService.getTareas().subscribe((data) => {
-      this.tarea = data;
+      this.tareas = data;
     });
   }
 }
