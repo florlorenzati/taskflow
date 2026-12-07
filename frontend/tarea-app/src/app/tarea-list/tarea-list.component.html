@@ -1,0 +1,20 @@
+<!-- tarea-list.component.html -->
+
+<div class="container mt-4">
+  <h4>TaskFlow</h4>
+  <h1 class="mb-3 d-flex justify-content-center">Gestor de tareas</h1>
+  <ul class="list-group">
+    @for (tarea of tareas(); track tarea.id) {
+      <li class="list-group-item d-flex justify-content-between">
+        {{ tarea.titulo }}
+        @if (tarea.completada) {
+          <span class="badge tarea-completada ms-2">Completada</span>
+        } @else {
+          <span class="badge tarea-pendiente ms-2">Pendiente</span>
+        }
+      </li>
+    } @empty {
+      <li class="list-group-item">No hay tareas registradas</li>
+    }
+  </ul>
+</div>
