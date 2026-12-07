@@ -1,0 +1,22 @@
+h1 {
+  color: #4c167e;
+  font-weight: 700;
+}
+
+h4 {
+  color: #424b52;
+}
+
+.list-group-item:hover {
+  background-color: #ffeffe;
+}
+
+.tarea-completada {
+  background-color: #2b9b95;
+  color: #ffffff;
+}
+
+.tarea-pendiente {
+  background-color: #d32d93;
+  color: #ffffff;
+}
