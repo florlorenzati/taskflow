@@ -7,6 +7,7 @@ import { Tarea } from '../tarea.model';
 @Component({
   selector: 'app-tarea-list',
   templateUrl: './tarea-list.component.html',
+  styleUrl: './tarea-list.component.css',
 })
 export class TareaListComponent implements OnInit {
   tareas = signal<Tarea[]>([]);
